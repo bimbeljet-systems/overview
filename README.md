@@ -64,7 +64,7 @@ Proyek eksternal seperti **AMKA-App** tidak termasuk di sini.
 ## 📌 Catatan
 
 Organisasi ini hanya mencakup **Bimbel JET**, bukan proyek luar seperti:
-- AMKA Project / AMKA-App  
+
 - Balik Buku  
 - Java Resonance  
 - Bumi Band  
